@@ -13,19 +13,12 @@ This is an experiment. I wanted to know if software could match the pace of Shor
 
 ## How a Short gets made
 
-```mermaid
-flowchart LR
-    A["Topic"] --> B["Script, with a primary<br/>source for every fact"]
-    B --> C["Voice"]
-    C --> D["Presenter"]
-    C --> E["Pictures, timed<br/>to the words"]
-    D --> F["Captions, sound<br/>and cover"]
-    E --> F
-    F --> G{"Final check"}
-    G -- fails --> X["Fix it and<br/>run it again"]
-    X --> G
-    G -- passes --> H["I watch it and<br/>upload it myself"]
-```
+1. **Script.** Every fact needs a primary source before it goes in.
+2. **Voice.** The script is read in the channel's own voice, and every word is timed.
+3. **Picture.** The presenter fills the bottom half. The top half shows photos and graphics that land on the words.
+4. **Finish.** Captions, sound and a cover are added.
+5. **Check.** The finished video has to pass a list of rules. If it fails, it doesn't get an upload folder.
+6. **Upload.** I watch it and post it myself. The program never posts anything.
 
 ## What the final check looks for
 
